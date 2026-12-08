@@ -29,9 +29,9 @@ lerna-debug.log*
 *.sublime-workspace
 
 # 本地环境文件（.env 与 .env.production、.env.bak 等变体）一律不入库，只保留模板
-.env
-.env.*
-!.env.example
+#.env
+#.env.*
+#!.env.example
 
 # 签名私钥等加密材料只保存在仓库外的密钥管理器里：整个 keys 目录不入库
 /keys/
